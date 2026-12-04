@@ -10,9 +10,9 @@
 			<Description>The Mk-13 guided missile launching system (GMLS) 
 			is a single-arm missile launcher designed for use on frigates and other military vessels.
 
-			Max engagement range: 8000m
-			Rate of Fire: 75
-			Reload Time: 9 seconds
+			Max engagement range: 7000m
+			Rate of Fire: 25
+			Reload Time: 10 seconds
 			Ammo: RIM-66 AA, RGM-84 Harpoon ASHM 
 			</Description>
 			<Icon>Textures\GUI\Icons\TTMK13.dds</Icon>

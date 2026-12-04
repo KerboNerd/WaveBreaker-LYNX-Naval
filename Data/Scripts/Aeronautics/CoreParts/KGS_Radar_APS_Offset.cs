@@ -14,7 +14,7 @@ using static Scripts.Structure.WeaponDefinition.HardPointDef.HardwareDef.Hardwar
 namespace Scripts {   
     partial class Parts {
         // Don't edit above this line
-        WeaponDefinition KGS_APSRadar_Offset => new WeaponDefinition
+        WeaponDefinition KGS_APSRadar_Offset_Extra => new WeaponDefinition
         {
             Assignments = new ModelAssignmentsDef
             {

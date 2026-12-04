@@ -12,8 +12,8 @@
 			for the joint French/Italian Horizon-class frigate project and FREMM frigate.
 
 				Max engagement range: 3000m
-				Rate of Fire: 120
-				Reload Time: 8 Seconds
+				Rate of Fire: 80
+				Reload Time: 20 Seconds
 				Ammo: 76mm Shell
 			</Description>
 			<Icon>Textures\GUI\Icons\TTOTO76.dds</Icon>

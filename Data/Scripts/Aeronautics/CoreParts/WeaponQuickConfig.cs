@@ -67,7 +67,7 @@ public static class MissileConfig
     public static float IRIST_Health = 55; // Health of the IRIS-T missile
     public static float IRIST_MaxRange = 5000f; // Max Range of the IRIS-T missile
     public static float IRIST_MinRange = 0f; // Min Range of the IRIS-T missile
-    public static float IRIST_MaxSpeed = 520f; // Max Speed of the IRIS-T missile
+    public static float IRIST_MaxSpeed = 575f; // Max Speed of the IRIS-T missile
     public static float IRIST_Inventory = 0.037f * InventoryMultiplier; // Inventory capacity in kL.
     public static float IRIST_Mass = 87.4f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -91,7 +91,7 @@ public static class MissileConfig
     public static float R77_Health = 75; // Health of the R-77 missile
     public static float R77_MaxRange = 15000f; // Max Range of the R-77 missile
     public static float R77_MinRange = 3000f; // Min Range of the R-77 missile
-    public static float R77_MaxSpeed = 700f; // Max Speed of the R-77 missile
+    public static float R77_MaxSpeed = 850f; // Max Speed of the R-77 missile
     public static float R77_Inventory = 0.113f * InventoryMultiplier; // Inventory capacity in kL.
     public static float R77_Mass = 175f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -108,18 +108,18 @@ public static class MissileConfig
     public static float RVVAEPD_Health = 130; // Health of the RVV-AE-PD missile
     public static float RVVAEPD_MaxRange = 17000f; // Max Range of the RVV-AE-PD missile
     public static float RVVAEPD_MinRange = 4000f; // Min Range of the RVV-AE-PD missile
-    public static float RVVAEPD_MaxSpeed = 780f; // Max Speed of the RVV-AE-PD missile
+    public static float RVVAEPD_MaxSpeed = 850f; // Max Speed of the RVV-AE-PD missile
     public static float RVVAEPD_Inventory = 0.113f * InventoryMultiplier; // Inventory capacity in kL.
     public static float RVVAEPD_Mass = 190f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float AIM260_Health = 180; // Health of the AIM-260 missile
+    public static float AIM260_Health = 200; // Health of the AIM-260 missile
     public static float AIM260_MaxRange = 20000f; // Max Range of the AIM-260 missile
     public static float AIM260_MinRange = 4000f; // Min Range of the AIM-260 missile
     public static float AIM260_MaxSpeed = 960f; // Max Speed of the AIM-260 missile
     public static float AIM260_Inventory = 0.100f * InventoryMultiplier; // Inventory capacity in kL.
     public static float AIM260_Mass = 180f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float R37M_Health = 130; // Health of the R-37M missile
+    public static float R37M_Health = 160; // Health of the R-37M missile
     public static float R37M_MaxRange = 18000f; // Max Range of the R-37M missile
     public static float R37M_MinRange = 4000f; // Min Range of the R-37M missile
     public static float R37M_MaxSpeed = 930f; // Max Speed of the R-37M missile - MACH 6
@@ -137,7 +137,7 @@ public static class MissileConfig
     public static int S400_BoosterTime = 5; // Seconds (Unused due to tracked issues with orriginal implementation)
     public static float S400_BoosterAccel = 130; // Meters Per Second (Converted to Secondary Stage Accell)
     public static float S400_Inventory = 2.800f * SAM_InventoryMultiplier; // Inventory capacity in kL.
-    public static float S400Ship_Inventory = 20.000f * InventoryMultiplier; // Inventory capacity in kL.
+    public static float S400Ship_Inventory = 22.400f * InventoryMultiplier; // Inventory capacity in kL.
     public static float S400_Mass = 1900f; // Mass in kg.
     public static float S400_HealthHit = 110; // How much damage the missile does to other projectiles
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -200,7 +200,7 @@ public static class MissileConfig
     public static float Zircon_Inventory = 3.460f * InventoryMultiplier; // Inventory capacity in kL.
     public static float Zircon_Mass = 3000f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float Oniks_Health = 140; // Health of the Oniks missile
+    public static float Oniks_Health = 120; // Health of the Oniks missile
     public static int Oniks_BoosterTime = 8; // Seconds
     public static float Oniks_BoosterAccel = 35; // Meters Per Second
     public static float Oniks_SkimmingAltitude = 30f; // Meters
@@ -208,11 +208,11 @@ public static class MissileConfig
     public static float Oniks_TerminalApproachDistance = 300f; // Meters
     public static float Oniks_MaxRange = 9000f; // Max Range of the Oniks missile
     public static float Oniks_MinRange = 3000f; // Min Range of the Oniks missile
-    public static float Oniks_MaxSpeed = 700f; // Max Speed of the Oniks missile
+    public static float Oniks_MaxSpeed = 650f; // Max Speed of the Oniks missile
     public static float Oniks_Inventory = 3.410f * InventoryMultiplier; // Inventory capacity in kL.
     public static float Oniks_Mass = 3000f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float Kalibr_Health = 160; // Health of the Kalibr missile
+    public static float Kalibr_Health = 140; // Health of the Kalibr missile
     public static int Kalibr_BoosterTime = 8; // Seconds
     public static float Kalibr_BoosterAccel = 45; // Meters Per Second
     public static float Kalibr_SkimmingAltitude = 50f; // Meters
@@ -223,7 +223,7 @@ public static class MissileConfig
     public static float Kalibr_MaxSpeed = 450f; // Max Speed of the Kalibr missile
     public static float Kalibr_Mass = 3000f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float Moskit_Health = 165; // Health of the Moskit missile
+    public static float Moskit_Health = 150; // Health of the Moskit missile
     public static int Moskit_BoosterTime = 4; // Seconds
     public static float Moskit_BoosterAccel = 128; // Meters Per Second
     public static float Moskit_SkimmingAltitude = 30f; // Meters
@@ -233,11 +233,11 @@ public static class MissileConfig
     public static int Moskit_ReloadTime = 25 * 60; // Reload time in ticks multiplied to Seconds
     public static float Moskit_MaxRange = 8000f; // Max Range of the Moskit missile
     public static float Moskit_MinRange = 3000f; // Min Range of the Moskit missile
-    public static float Moskit_MaxSpeed = 650f; // Max Speed of the Moskit missile
+    public static float Moskit_MaxSpeed = 700f; // Max Speed of the Moskit missile
     public static float Moskit_Inventory = 3.720f * InventoryMultiplier; // Inventory capacity in kL.
     public static float Moskit_Mass = 4000f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float S1M_Health = 150; // Health of the S-1M missile
+    public static float S1M_Health = 130; // Health of the S-1M missile
     public static float S1M_MaxRange = 8000f; // Max Range of the S-1M missile
     public static float S1M_MinRange = 3000f; // Min Range of the S-1M missile  
     public static float S1M_MaxSpeed = 600f; // Max Speed of the S-1M missile
@@ -253,7 +253,7 @@ public static class MissileConfig
     public static float Harpoon_MaxSpeed = 600f; // Max Speed of the Harpoon missile
     public static float Harpoon_Mass = 4000f; // Mass in kg.
     // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-    public static float Tomahawk_Health = 170; // Health of the Tomahawk missile
+    public static float Tomahawk_Health = 160; // Health of the Tomahawk missile
     public static float Tomahawk_BoostAltitude = 100f; // Meters    
     public static float Tomahawk_SkimmingAltitude = 50f; // Meters    
     public static float Tomahawk_TerminalApproachAltitude = 10f; // Meters    

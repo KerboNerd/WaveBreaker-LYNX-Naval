@@ -63,7 +63,7 @@ namespace Scripts
                 LXN_STRELAM_1,
                 LXN_PALASHM_1,
                 LXN_PALASHM_1_MISSILE,
-                LXN_PALASHM_CAMERA_1,
+                // LXN_PALASHM_CAMERA_1,
                 LXN_9M723_1,
                 LXN_SubVLS_1,
 
@@ -102,7 +102,9 @@ namespace Scripts
                 ZSP_30mm_Autocannon_Turret,
 
                 ZSP_Heli_Optics,
-                ZSP_Helicopter_Radar
+                ZSP_Helicopter_Radar,
+
+                KGS_APSRadar_Offset_Extra
             );
         }
     }

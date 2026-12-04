@@ -45,7 +45,7 @@ namespace Scripts
             AmmoRound = "LXN_HeavyAntiAir_FRAG",
             BaseDamage = 4000,
             // BaseDamageCutoff = 0,
-            Mass = 20f,
+            Mass = 5f,
             NoGridOrArmorScaling = true,
 
             Shape = new ShapeDef // Defines the collision shape of the projectile, defaults to LineShape and uses the visual Line Length if set to 0.
@@ -93,7 +93,7 @@ namespace Scripts
             AmmoRound = "LXN_MediumAntiAir_FRAG",
             BaseDamage = 2000,
             // BaseDamageCutoff = 0,
-            Mass = 10f,
+            Mass = 2f,
             NoGridOrArmorScaling = true,
 
             Shape = new ShapeDef // Defines the collision shape of the projectile, defaults to LineShape and uses the visual Line Length if set to 0.
